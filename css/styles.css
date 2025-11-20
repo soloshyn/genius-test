@@ -1,0 +1,55 @@
+:root {
+  --color-primery-dark: #31261a;
+  --color-primery-light: #faf4ea;
+  --color-brand: #819b57;
+}
+
+/* Base*/
+ul {
+  list-style-type: none;
+}
+
+/* Button*/
+.button {
+  color: var(--color-primery-light);
+  background-color: var(--color-brand);
+  border: 2px solid var(--color-brand);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.button:hover {
+  color: #465929;
+  background-color: transparent;
+}
+
+.button:focus {
+  background-color: hotpink;
+}
+
+/* Link*/
+.link {
+  color: var(--color-primery-light);
+}
+
+.link:hover {
+  color: var(--color-brand);
+}
+/* Hero section*/
+.hero-title {
+  color: var(--color-primery-light);
+}
+
+.hero-title .accent {
+  color: var(--color-brand);
+}
+
+/* Advantages sections*/
+.advantages-list {
+  color: var(--color-primery-light);
+  background-color: var(--color-brand);
+}
+
+.section-title {
+  color: var(--color-primery-dark);
+}
